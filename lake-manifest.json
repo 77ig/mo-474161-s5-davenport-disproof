@@ -1,0 +1,8 @@
+{
+  "version": "1.3.0",
+  "packagesDir": ".lake/packages",
+  "packages": [],
+  "name": "mo_474161_s5_davenport_disproof",
+  "lakeDir": ".lake",
+  "fixedToolchain": false
+}
