@@ -1,0 +1,29 @@
+version: "v0.4"
+project:
+  name: "Disproof of MathOverflow 474161 (Odd-Permutation Davenport Constant in S_5)"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof refuting the conjecture posed on
+    MathOverflow 474161 that every multiset of 9 odd permutations in S_5 admits a nonempty
+    subpermutation whose product is the identity, certified by an explicit 9-element
+    counterexample and a 96-state transposed bitmask reachability invariant.
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+classification:
+  arxiv:
+    - "math.GR"
+    - "math.CO"
+  msc2020:
+    - "20B30"
+    - "11B75"
+sources:
+  - title: "MathOverflow 474161: Davenport constant for odd permutations in S_n"
+    id: "https://mathoverflow.net/questions/474161"
+    type: "web post"
+alignment:
+  - informal: "Negation of the conjecture that every list of 9 odd permutations in S_5 has a nonempty subpermutation with identity product"
+    formal: "Mo474161.mo_474161_disproof"
